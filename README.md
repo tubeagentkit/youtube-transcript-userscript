@@ -7,7 +7,7 @@ A userscript that adds a **Transcript** button next to the like and share button
 ## Install
 
 1. Install a userscript manager: [Tampermonkey](https://www.tampermonkey.net/), [Violentmonkey](https://violentmonkey.github.io/) or [Greasemonkey](https://www.greasespot.net/).
-2. Open the install link: **[youtube-transcript-button.user.js](https://raw.githubusercontent.com/tubeagentkit/youtube-transcript-userscript/main/youtube-transcript-button.user.js)**, and confirm. It is also on [Greasy Fork](https://greasyfork.org/en/scripts/611829-youtube-transcript-button), which syncs from this repository.
+2. Open the install link: **[youtube-transcript-button.user.js](https://raw.githubusercontent.com/tubeagentkit/youtube-transcript-userscript/main/youtube-transcript-button.user.js)**, and confirm. It is also on [Greasy Fork](https://greasyfork.org/en/scripts/611829-youtube-transcript-button), which syncs from this repository, and on [OpenUserJS](https://openuserjs.org/scripts/tubeagentkit/YouTube_Transcript_Button).
 3. Open any YouTube video. The button appears in the action row.
 
 ## What it does
