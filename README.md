@@ -29,6 +29,8 @@ YouTube changes its page layout from time to time. If the button stops showing u
 ## Related
 
 - [Setup guide](https://getyoutubetranscript.com/integrations/tampermonkey) on GetYouTubeTranscript.
+- [YouTube Shorts transcript](https://getyoutubetranscript.com/youtube-shorts-transcript): the same result without a userscript, by pasting a Shorts link. Handy on a phone.
+- [Search a video's transcript](https://getyoutubetranscript.com/youtube-transcript-search) for a word and jump to the moment it is said.
 - [Chrome extension](https://chromewebstore.google.com/detail/youtube-transcript-ai-sum/bbappnicmjmiliipjcmciaffiglmoekd) that shows the transcript and an AI summary inside YouTube.
 - [YouTube transcript Chrome extensions compared](https://getyoutubetranscript.com/best/youtube-transcript-chrome-extensions), ours and others, if you would rather install an extension.
 - [YouTube MCP server](https://github.com/tubeagentkit/youtube-mcp) for Claude, ChatGPT, Cursor and VS Code.
