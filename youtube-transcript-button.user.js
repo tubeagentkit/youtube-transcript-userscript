@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         YouTube Transcript Button
 // @namespace    https://github.com/tubeagentkit/youtube-transcript-userscript
-// @version      1.0.0
+// @version      1.0.1
 // @description  Adds a Transcript button under YouTube videos and Shorts that opens the full timestamped transcript on GetYouTubeTranscript in a new tab.
 // @author       tubeagentkit
 // @license      MIT
@@ -22,13 +22,14 @@
     const BUTTON_ID = 'gyt-transcript-button';
     const VIDEO_ID = /^[A-Za-z0-9_-]{11}$/;
 
-    // The video ID comes from the page URL only: ?v= on watch pages, /shorts/<id> on Shorts.
+    // The video ID comes from the page URL only: ?v= on watch pages, /shorts/<id> on Shorts and
+    // /live/<id> on shared live stream links, where YouTube shows the watch page but keeps the address.
     function currentVideoId() {
         const url = new URL(location.href);
         const fromQuery = url.searchParams.get('v');
         if (fromQuery && VIDEO_ID.test(fromQuery)) return fromQuery;
-        const shorts = url.pathname.match(/^\/shorts\/([A-Za-z0-9_-]{11})/);
-        return shorts ? shorts[1] : null;
+        const fromPath = url.pathname.match(/^\/(?:shorts|live)\/([A-Za-z0-9_-]{11})/);
+        return fromPath ? fromPath[1] : null;
     }
 
     function transcriptUrl(videoId) {
