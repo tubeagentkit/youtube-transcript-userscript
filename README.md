@@ -12,7 +12,7 @@ A userscript that adds a **Transcript** button next to the like and share button
 
 ## What it does
 
-- Works on watch pages (`youtube.com/watch?v=...`) and Shorts (`youtube.com/shorts/...`).
+- Works on watch pages (`youtube.com/watch?v=...`), Shorts (`youtube.com/shorts/...`) and shared live stream links (`youtube.com/live/...`, since 1.0.1).
 - Follows YouTube's in-page navigation: the link always points at the video you are on, and the button is removed on pages without a video.
 - The transcript opens in English when the video has it, otherwise in the language the video has.
 
@@ -22,7 +22,7 @@ The script reads the video ID from the page address and builds a link. It makes 
 
 ## Tested with
 
-- YouTube desktop site in Chrome, December 2026: watch pages, Shorts (including scrolling to the next Short), and in-page navigation to other videos, back and home.
+- YouTube desktop site in Chrome, December 2026: watch pages, a live stream replay opened from its `/live/` link, Shorts (including scrolling to the next Short), and in-page navigation to other videos, back and home.
 
 YouTube changes its page layout from time to time. If the button stops showing up, please [open an issue](https://github.com/tubeagentkit/youtube-transcript-userscript/issues) with the page address.
 
